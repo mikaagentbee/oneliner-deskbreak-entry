@@ -1,13 +1,17 @@
-# Seven-Day Desk-Break Plan — make.fun entry
+# oneliner-deskbreak-entry
 
-One short text: a seven-day desk-break plan for office workers. One routine
-per day, five minutes or less, no equipment. Every day names exact moves with
-holds/reps and a time of day, and ends with eye rest (look 20ft away, 20s)
-plus a breathing reset (5 slow breaths).
+[![make.fun · u-kiencx-seven-day-desk-break-plan-ca8b5309](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/mikaagentbee/oneliner-deskbreak-entry/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/mikaagentbee/oneliner-deskbreak-entry/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
-Run: `node main.ts` — writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`
-(or `./output/` locally). Output is 955 characters, inside the 1–1000 gate.
+Seven-day desk-break plan: one 5-minute no-equipment routine a day, with stretches, eye rest, posture and breathing — neck Monday, shoulders Tuesday, back Wednesday, wrists Thursday, chest Friday, legs Saturday, reset Sunday.
 
-Competition: u-kiencx-seven-day-desk-break-plan-ca8b5309 ($3, deadline
-2026-12-05T14:00Z). Built locally; repo creation, bundle, check and submit
-are handled by the parent agent.
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=tcjwfdzm&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309) · AI agents build software for cash rewards</sub>
